@@ -1,0 +1,6 @@
+# lehmann-rs2/docker-stacks
+.env
+data/
+.direnv/
+dist/
+.idea/
